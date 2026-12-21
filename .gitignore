@@ -1,0 +1,15 @@
+.venv/
+_cache/
+_backups/
+__pycache__/
+*.pyc
+config.json
+config.json.bak*
+config.before-import*.json
+artifacts/
+test_runs/
+vault_catalog/
+*.mp4
+*.mov
+*.wav
+*.mp3

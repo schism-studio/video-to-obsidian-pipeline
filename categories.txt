@@ -1,0 +1,112 @@
+# categories.txt - edit freely. One entry per line: Name | one-line definition
+# Sections: [topics] become [[wikilinks]]; [formats] are plain labels.
+
+[topics]
+Music production | Making music: DAWs, beats, composition, arrangement, synths, sampling.
+Mixing & mastering | Mixing, mastering, EQ, compression, loudness, delivery standards.
+Sound design | Creating sounds: synthesis, foley, SFX, audio effects, ambience.
+Audio post-production | Dialogue editing, film and video mixing, ADR, restoration, broadcast audio.
+Audio plugins & DAWs | Specific plugins, DAWs, VSTs, audio software and hardware tools.
+Audio hardware & studio gear | Interfaces, monitors, microphones, controllers, studio setup and acoustics.
+Music theory & education | Theory, ear training, instrument technique, learning music.
+Music discovery & culture | Artists, albums, genres, playlists, music news, scenes and recommendations.
+Music history & musicology | Historical and scholarly study of music, composers, recordings and eras.
+Live performance & DJing | Performing, DJ sets, touring, live sound.
+Podcasting & voice | Podcast production, voice work, narration, voice tools.
+Software development | Programming, code, languages, architecture, debugging.
+C++ & JUCE development | C++ and JUCE audio-plugin and application development.
+Python & scripting | Python, scripts, automation code, data processing.
+Git & version control | Git, branching, GitHub, release workflows, CI.
+Build systems & packaging | CMake, compilers, installers, release packaging, dependency management.
+Web development | Websites, front end, back end, hosting, web frameworks.
+Databases & data | Databases, spreadsheets, data analysis, data tools.
+DevOps & self-hosting | Servers, Docker, home labs, self-hosted services, networking setups.
+Cybersecurity & privacy | Security, privacy, scams, malware, account protection.
+Open-source software | Free and open-source projects, licenses, community tools.
+AI tools & models | Using AI models and apps: LLMs, image, video and voice generators.
+Local AI & GPU workflows | Running models locally, GPUs, quantization, inference setups.
+Prompting & AI workflows | Prompt techniques, agents, AI-assisted workflows and automation.
+AI news & ethics | AI industry news, policy, safety, copyright and ethics.
+Machine learning & research | ML theory, papers, training, datasets.
+Video editing | Editing video, DaVinci Resolve, Premiere, cuts, pacing.
+Color grading & VFX | Color correction, grading, visual effects, motion graphics.
+Filmmaking & cinematography | Directing, cameras, lighting, shot craft, film production.
+Photography | Photos, cameras, lenses, editing, composition.
+Animation & 3D | 2D and 3D animation, Blender, modelling, rigging, anime production.
+Graphic design & art | Illustration, design, typography, digital and traditional art.
+Video processing & codecs | FFmpeg, encoding, formats, conversion, upscaling, compression.
+Media libraries & organization | Organizing, tagging and archiving media, metadata, library managers.
+Streaming & live broadcasting | Live streaming, OBS, overlays, chat tools, stream setups.
+Creator tools & growth | Tools and tactics for content creators, audience growth, monetization.
+Social media & platforms | How platforms work: features, algorithms, trends and changes on social networks. Not for content that merely appears on social media.
+Automation & bots | Bots, chat automation, workflows, macros, scheduled tasks.
+Gaming | Video games in general: gameplay, news, reviews, culture.
+Emulation & retro gaming | Emulators, ROMs, retro consoles, graphics backends, preservation.
+PC gaming & handhelds | PC games, handheld PCs, performance tuning, settings.
+Game development | Making games: engines, design, modding.
+PC building & hardware | Building and testing PCs, components, benchmarks, cooling.
+Computer troubleshooting | Fixing hardware, drivers, Windows and software problems.
+Operating systems | Windows, Linux, macOS settings, tips and customization.
+Mobile & gadgets | Phones, tablets, wearables, consumer electronics.
+Consumer tech news & reviews | Tech product news, launches and reviews.
+Networking & internet | Wi-Fi, routers, ISPs, VPNs, protocols.
+Web resources & utilities | Useful websites, free online tools and utilities.
+Productivity & note-taking | Obsidian, knowledge management, workflows, task systems.
+Education & study tools | Learning, studying, courses, study aids, academic help.
+Languages & linguistics | Learning languages, linguistics, translation.
+History | Historical events, eras, people and research.
+Archaeology & ancient world | Ancient civilizations, artifacts, archaeology.
+Military & war history | Wars, battles, weapons, military technology and strategy.
+Politics & government | Politics, elections, policy, government and law.
+World news & current events | News events, geopolitics, breaking stories.
+Economics & finance | Markets, investing, economy, personal finance.
+Business & entrepreneurship | Starting and running a business, marketing, sales, careers.
+Freelancing & client work | Client services, pricing, contracts, independent work.
+Law & copyright | Legal issues, licensing, copyright, contracts.
+Science & nature | General science, biology, physics, chemistry, environment.
+Space & astronomy | Space, astronomy, spaceflight, cosmology.
+Math & logic | Mathematics, puzzles, logic and statistics.
+Engineering & DIY | Electronics, repairs, building things, maker projects.
+Electronics & embedded | Circuits, microcontrollers, Arduino, soldering, hardware hacking.
+Cars & transportation | Cars, motorcycles, planes, trains, transport.
+Home & lifestyle | Home, decor, cooking, gardening, everyday life.
+Food & cooking | Recipes, restaurants, techniques.
+Health & medicine | Medical information, conditions, treatments, public health.
+Fitness & sports training | Exercise, training programs, nutrition for sport.
+Mental health & wellness | Stress, sleep, relaxation, mindfulness, therapy.
+Sports | Sports news, games, athletes, leagues.
+Film & TV | Movies, series, reviews, trailers, industry news.
+Anime & manga | Anime, manga, Japanese pop culture.
+Books & literature | Books, authors, reading, writing craft.
+Comedy & memes | Comedy bits, satire, sarcasm, ironic or joking takes, skits, stand-up, memes and viral humor. Use this when the speaker is performing or joking, whatever the subject of the joke.
+Celebrity & pop culture | Celebrities, entertainment news, trends.
+Travel & places | Travel, locations, geography, local guides.
+Culture & society | Social issues, sociology, culture, religion and philosophy.
+Psychology & self-improvement | Habits, motivation, psychology, personal growth.
+Shopping & deals | Products, deals, buying guides, price comparisons.
+Fashion & beauty | Clothing, style, grooming, cosmetics.
+Pets & animals | Pets, wildlife, animal care.
+Parenting & family | Children, family life, relationships.
+Careers & jobs | Job searching, workplace advice, industry careers.
+Personal story or vlog | Personal experiences, daily life, opinions about the creator's own life.
+Promotional or advertisement | Primarily selling a product, service, course or channel.
+Other | Fits none of the above after honest consideration.
+
+[formats]
+Tutorial | Teaches how to complete a task step by step.
+Tips & tricks | A set of short techniques or hacks, not a full procedure.
+Resource roundup | A list of websites, tools, apps, plugins or links worth knowing.
+Demo or walkthrough | Shows a product, feature or workflow in action.
+Review | Evaluates a product, service, album, film or game.
+Comparison | Compares two or more options against each other.
+News or announcement | Reports an event, release or update.
+Explainer | Explains how or why something works or happened.
+Opinion or commentary | A sincere personal take, argument or reaction. Not for jokes, satire or comedy bits.
+Interview or discussion | Conversation between people or a panel.
+Case study or breakdown | Analyzes a specific project, song, scene or event in depth.
+Showcase or highlight | Shows off work, results, performances or clips.
+Challenge or experiment | Tests something or tries a challenge.
+Story or vlog | Narrative, personal story or day-in-the-life.
+Entertainment or comedy | Made mainly to entertain: comedy bits, satire, sarcasm, skits, pranks, jokes. Use this when the speaker is joking, even if the subject is serious.
+Promotion or advertisement | Mainly promotes a product, service or channel.
+Other | Fits none of the above.
