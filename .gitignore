@@ -5,11 +5,17 @@ __pycache__/
 *.pyc
 config.json
 config.json.bak*
+config.json.run-backup
 config.before-import*.json
 artifacts/
 test_runs/
 vault_catalog/
+*staging*/
+known_names.txt
+scene_text_words.txt
 *.mp4
 *.mov
+*.mkv
+*.webm
 *.wav
 *.mp3

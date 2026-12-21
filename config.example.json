@@ -1,0 +1,75 @@
+{
+  "paths": {
+    "videos_dir": "videos",
+    "artifacts_dir": "artifacts",
+    "vault_catalog_dir": "vault_catalog",
+    "stages_dir": "stages",
+    "last_vault_dir": "",
+    "known_names_file": "known_names.txt",
+    "scene_words_file": "scene_text_words.txt",
+    "obsidian_vault_dir": ""
+  },
+  "models": {
+    "whisper": {
+      "model_size": "large-v3",
+      "compute_type": "float16",
+      "device": "cuda",
+      "vad_filter": true,
+      "vad_min_silence_ms": 500
+    },
+    "florence": {
+      "model_id": "microsoft/Florence-2-large",
+      "attn_implementation": "sdpa",
+      "sample_interval_sec": 0.5,
+      "min_height_ratio": 0.07,
+      "name_min_height_ratio": 0.035,
+      "extract_embedded_images": true,
+      "max_images_per_video": 10,
+      "min_persistence_samples": 2,
+      "merge_window_sec": 30.0,
+      "verify_enabled": true,
+      "caption_filter_enabled": true,
+      "scene_text_filter_enabled": true,
+      "motion_gate_enabled": true,
+      "watermark_frac": 0.25,
+      "pass2_interval_sec": 2.0
+    },
+    "qwen_vl": {
+      "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "num_keyframes": 4,
+      "min_pixels": 16384,
+      "max_pixels": 65536
+    },
+    "qwen_synthesis": {
+      "model_id": "Qwen/Qwen2.5-14B-Instruct",
+      "attn_implementation": "sdpa",
+      "max_new_tokens": 1800
+    }
+  },
+  "stages": [
+    {
+      "id": 1,
+      "name": "Transcription",
+      "script": "01_transcribe.py",
+      "output_suffix": ".transcript.txt"
+    },
+    {
+      "id": 2,
+      "name": "OCR and images",
+      "script": "02_florence_ocr.py",
+      "output_suffix": ".florence_ocr.txt"
+    },
+    {
+      "id": 3,
+      "name": "Visual analysis",
+      "script": "03_visual_analysis.py",
+      "output_suffix": ".analysis.json"
+    },
+    {
+      "id": 4,
+      "name": "Synthesis",
+      "script": "04_protocol_synthesis.py",
+      "output_suffix": ".final.json"
+    }
+  ]
+}
